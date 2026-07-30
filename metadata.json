@@ -1,0 +1,6 @@
+{
+  "name": "Brew & Dig Coffee Co.",
+  "description": "Experience handcrafted coffee, live construction play with real excavators, and an action-packed gaming zone.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
