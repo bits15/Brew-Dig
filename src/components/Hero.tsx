@@ -32,7 +32,7 @@ export const Hero: React.FC<HeroProps> = ({
           <img
               src={brewDigLogo}
               alt="Brew & Dig Coffee Co. Logo"
-              className="w-16 h-16 object-cover"
+              className="w-20 h-20 object-cover"
             />
           <div>
             <span className="text-white font-black text-xl tracking-widest uppercase block leading-none">
